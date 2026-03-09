@@ -1,0 +1,1 @@
+{"version":2,"defects":{"Integration\\GatewayClientTest::testSendWithMutualTlsReturnsResponseBody":1},"times":{"Unit\\HmacSignerTest::testSignComputesExpectedSha256Hmac":0.002,"Integration\\GatewayClientTest::testSendWithMutualTlsReturnsResponseBody":0.592}}
